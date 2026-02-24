@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Home</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav>
+    <a href="/">Home</a>
+    <a href="/about/">About Us</a>
+    <a href="/contact/">Contact</a>
+</nav>
+
+<header>
+    <h1>{{ college_name }}</h1>
+    <p>Department of {{ course }}</p>
+</header>
+
+<section>
+    <h2>Welcome</h2>
+    <p>
+        Welcome to {{ college_name }}.
+        We provide quality education and skill development.
+    </p>
+</section>
+
+<footer>
+    <p>&copy; {{ year }} {{ college_name }}</p>
+</footer>
+
+</body>
+</html>

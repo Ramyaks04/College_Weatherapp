@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/about/">About Us</a>
+    <a href="/contact/">Contact</a>
+</nav>
+
+<header>
+    <h1>Contact Us</h1>
+</header>
+
+<section>
+
+{% if success %}
+    <p style="color: green;">
+        Thank you, {{ name }}! Your message has been submitted.
+    </p>
+{% endif %}
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Message:</label><br>
+    <textarea name="message" rows="4" required></textarea><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 ABC College</p>
+</footer>
+
+</body>
+</html>

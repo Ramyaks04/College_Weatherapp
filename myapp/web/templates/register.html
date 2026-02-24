@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SKCET Student Registration</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<div class="container">
+    <h1>SKCET</h1>
+    <h2>Student Cutoff Registration</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+        <input type="text" name="name" placeholder="Student Name" required>
+        <input type="number" name="physics" placeholder="Physics Marks" required>
+        <input type="number" name="chemistry" placeholder="Chemistry Marks" required>
+        <input type="number" name="maths" placeholder="Maths Marks" required>
+
+        <button type="submit">Calculate Cutoff</button>
+    </form>
+
+    {% if cutoff %}
+    <div class="result">
+        <p><strong>Cutoff Mark:</strong> {{ cutoff }}</p>
+        <p>Data saved successfully</p>
+    </div>
+    {% endif %}
+</div>
+
+</body>
+</html>

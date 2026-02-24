@@ -1,0 +1,206 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+nav {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: #00e5ff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ffffff;
+    border-bottom: 2px solid #00e5ff;
+}
+
+header {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 40px;
+    color: #00e5ff;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 20px;
+    font-weight: 300;
+}
+
+section {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+section h2 {
+    color: #00e5ff;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+section p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+form label {
+    font-size: 14px;
+    color: #cccccc;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #00e5ff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+form button:hover {
+    background: #00bcd4;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.7);
+    font-size: 14px;
+} */
+ body { 
+
+    background: linear-gradient(to right, #74ebd5, #acb6e5); 
+
+    font-family: Arial, sans-serif; 
+
+} 
+
+ 
+
+.container { 
+
+    width: 400px; 
+
+    margin: 100px auto; 
+
+    background: white; 
+
+    padding: 25px; 
+
+    border-radius: 10px; 
+
+    text-align: center; 
+
+} 
+
+ 
+
+h1 { 
+
+    color: #333; 
+
+} 
+
+ 
+
+input { 
+
+    width: 80%; 
+
+    padding: 10px; 
+
+    margin: 10px 0; 
+
+} 
+
+ 
+
+button { 
+
+    padding: 10px 20px; 
+
+    background: #2196f3; 
+
+    color: white; 
+
+    border: none; 
+
+    cursor: pointer; 
+
+} 
+
+ 
+
+button:hover { 
+
+    background: #0b7dda; 
+
+} 
+
+ 
+
+.weather-box { 
+
+    margin-top: 20px; 
+
+    padding: 15px; 
+
+    background: #f3f3f3; 
+
+    border-radius: 8px; 
+
+} 
+
+ 
+
+.error { 
+
+    color: red; 
+
+    margin-top: 10px; 
+
+} 

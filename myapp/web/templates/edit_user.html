@@ -1,0 +1,9 @@
+<form method="POST"> 
+ {% csrf_token %} 
+
+ <input type="text" name="name" value="{{ user.name }}"> 
+ <input type="email" name="email" value="{{ user.email }}"> 
+ <input type="text" name="city" value="{{ user.city }}"> 
+<button type="submit">Update</button> 
+
+</form> 
